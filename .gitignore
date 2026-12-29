@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+engine/Results/
+engine/SysReport/
+.DS_Store
+engine/Scripts/iasl*
+engine/Scripts/acpidump*
+engine/Scripts/macserial*
+engine/OCK_Files/
+
+# Saídas geradas pelo app na própria pasta
+/EFI/
+/EFI.anterior-*/
+/EFI.previous-*/
+/com.apple.recovery.boot/
+/Relatório de hardware/
+/Mapa USB/
+/Hardware Report/
+/USB Map/
+
+# Imagens de teste soltas
+/dark_*.png
+/Boot legacy/
+/Legacy boot/
+
+# Versões empacotadas e testes locais
+/versoes/
+/testes/
+
+# App de Mac: arquivos da compilação
+/mac/build/
+
+# Baixado só para estudo
+/GateKeeper-Tools-main/

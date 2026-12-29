@@ -1,0 +1,87 @@
+{
+    "Motherboard": {
+        "Name": "EXEMPLO Z890",
+        "Chipset": "Z890",
+        "Platform": "Desktop"
+    },
+    "BIOS": {
+        "Version": "1.0",
+        "Firmware Type": "UEFI",
+        "Secure Boot": "Enabled"
+    },
+    "CPU": {
+        "Manufacturer": "Intel",
+        "Processor Name": "Intel Core Ultra 9 285K",
+        "Codename": "Arrow Lake-S",
+        "Core Count": "24",
+        "CPU Count": "1",
+        "SIMD Features": "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2"
+    },
+    "GPU": {
+        "NVIDIA GeForce RTX 5090": {
+            "Manufacturer": "NVIDIA",
+            "Codename": "Blackwell",
+            "Device ID": "10DE-2B85",
+            "Device Type": "Discrete GPU",
+            "PCI Path": "PciRoot(0x0)/Pci(0x6,0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.RP12.PXSX",
+            "Resizable BAR": "Enabled"
+        },
+        "Intel Graphics (Arrow Lake-S)": {
+            "Manufacturer": "Intel",
+            "Codename": "Arrow Lake-S",
+            "Device ID": "8086-7D67",
+            "Device Type": "Integrated GPU",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x0)",
+            "ACPI Path": "\\_SB.PC00.GFX0"
+        }
+    },
+    "Monitor": {
+        "Monitor 4K": {
+            "Connector Type": "DP",
+            "Resolution": "3840x2160",
+            "Connected GPU": "NVIDIA GeForce RTX 5090"
+        }
+    },
+    "Network": {
+        "Intel Wi-Fi 7 BE200 320MHz": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-272B",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1C,0x0)/Pci(0x0,0x0)"
+        },
+        "Realtek 5GbE RTL8126": {
+            "Bus Type": "PCI",
+            "Device ID": "10EC-8126",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1C,0x1)/Pci(0x0,0x0)"
+        }
+    },
+    "Sound": {
+        "Realtek ALC S1220A": {
+            "Bus Type": "HDAUDIO",
+            "Device ID": "10EC-1168"
+        }
+    },
+    "USB Controllers": {
+        "Intel USB 3.20 xHCI Host Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-7F6E",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x0)"
+        }
+    },
+    "Input": {
+        "USB Input Device": {
+            "Bus Type": "USB",
+            "Device": "Teclado USB"
+        }
+    },
+    "Storage Controllers": {
+        "Standard NVM Express Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "15B7-FFFF",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1,0x0)/Pci(0x0,0x0)",
+            "Disk Drives": [
+                "WD_BLACK SN8100 4TB"
+            ]
+        }
+    }
+}

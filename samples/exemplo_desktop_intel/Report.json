@@ -1,0 +1,58 @@
+{
+    "Motherboard": {
+        "Name": "EXEMPLO B460M",
+        "Chipset": "B460",
+        "Platform": "Desktop"
+    },
+    "BIOS": {
+        "Version": "F1",
+        "Firmware Type": "UEFI",
+        "Secure Boot": "Enabled"
+    },
+    "CPU": {
+        "Manufacturer": "Intel",
+        "Processor Name": "Intel Core i5-10400",
+        "Codename": "Comet Lake-S",
+        "Core Count": "6",
+        "CPU Count": "1",
+        "SIMD Features": "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2"
+    },
+    "GPU": {
+        "Intel UHD Graphics 630": {
+            "Manufacturer": "Intel",
+            "Codename": "Comet Lake",
+            "Device ID": "8086-9BC8",
+            "Device Type": "Integrated GPU",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x0)",
+            "ACPI Path": "\\_SB.PC00.GFX0"
+        }
+    },
+    "Network": {
+        "Intel Ethernet Connection I219-V": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-0D4F",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1F,0x6)"
+        }
+    },
+    "USB Controllers": {
+        "Intel USB 3.1 xHCI Host Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A3AF",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x0)"
+        }
+    },
+    "Input": {
+        "USB Input Device": {
+            "Bus Type": "USB",
+            "Device": "Teclado USB"
+        }
+    },
+    "Storage Controllers": {
+        "Standard NVM Express Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "15B7-5009",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1B,0x0)/Pci(0x0,0x0)",
+            "Disk Drives": ["WD Blue SN550 500GB"]
+        }
+    }
+}

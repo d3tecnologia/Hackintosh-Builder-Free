@@ -1,0 +1,2 @@
+# O app de Mac é assinado: o git não pode mudar as quebras de linha dele.
+/mac/** -text

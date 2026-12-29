@@ -1,0 +1,77 @@
+{
+    "Motherboard": {
+        "Name": "EXEMPLO NOTEBOOK 15",
+        "Chipset": "HM86",
+        "Platform": "Laptop"
+    },
+    "BIOS": {
+        "Firmware Type": "UEFI",
+        "Secure Boot": "Disabled"
+    },
+    "CPU": {
+        "Manufacturer": "Intel",
+        "Processor Name": "Intel Core i7-4710HQ",
+        "Codename": "Haswell",
+        "Core Count": "4",
+        "CPU Count": "1",
+        "SIMD Features": "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2"
+    },
+    "GPU": {
+        "Intel HD Graphics 4600": {
+            "Manufacturer": "Intel",
+            "Codename": "Haswell",
+            "Device ID": "8086-0416",
+            "Device Type": "Integrated GPU",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x0)",
+            "ACPI Path": "\\_SB.PCI0.GFX0"
+        },
+        "NVIDIA GeForce GTX 860M": {
+            "Manufacturer": "NVIDIA",
+            "Codename": "Maxwell",
+            "Device ID": "10DE-1392",
+            "Device Type": "Discrete GPU",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1,0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PCI0.PEG0.PEGP"
+        }
+    },
+    "Network": {
+        "Intel Dual Band Wireless-AC 7260": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-08B1",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1C,0x3)/Pci(0x0,0x0)"
+        },
+        "Realtek PCIe GbE Family Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "10EC-8168",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1C,0x2)/Pci(0x0,0x0)"
+        }
+    },
+    "USB Controllers": {
+        "Intel USB 3.0 xHCI": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-8C31"
+        }
+    },
+    "Input": {
+        "PS/2 Keyboard": {
+            "Bus Type": "ACPI",
+            "Device": "Teclado PS/2"
+        }
+    },
+    "Storage Controllers": {
+        "Intel SATA AHCI Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-8C03",
+            "Disk Drives": [
+                "Kingston SA400 240GB"
+            ]
+        }
+    },
+    "Monitor": {
+        "Tela interna": {
+            "Connector Type": "eDP",
+            "Resolution": "1920x1080",
+            "Connected GPU": "Intel HD Graphics 4600"
+        }
+    }
+}
